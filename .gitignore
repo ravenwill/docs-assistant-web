@@ -1,0 +1,32 @@
+# Compiled output
+/dist
+/tmp
+/out-tsc
+
+# Dependencies
+/node_modules
+npm-debug.log*
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Test output
+/coverage
+/playwright-report
+/test-results
+__screenshots__/
+
+# Angular cache
+/.angular
+
+# Editors and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.sublime-workspace
+.DS_Store
+Thumbs.db
