@@ -44,7 +44,7 @@ flowchart LR
 Request flow for `POST /api/chat`:
 
 1. Rate limit and daily budget guard (per IP). Reject with 429 before any work.
-2. Zod validation of the body (max 10 messages, max 2000 characters each, last message from `user`).
+2. Zod validation of the body (max 10 messages, user messages max 500 characters, assistant messages max 2000, last message from `user`).
 3. Input guardrails (length, control characters, obvious injection markers are logged, never trusted).
 4. Retrieval: query = last user message (plus the previous user message when the last one is under 40 characters, to resolve follow-ups). BM25 returns top-K chunks with scores.
 5. Threshold gate: if the top score is below `RETRIEVAL_MIN_SCORE`, skip the model and stream a fixed refusal (`finishReason: "refused"`, `refusalReason: "no_sources"`). This is cheap and deterministic.
@@ -218,7 +218,8 @@ API (`.env.example` lists all with placeholders, no real values):
 | `RETRIEVAL_MIN_SCORE` | calibrated by evals | BM25 score below which the model is not called |
 | `CHUNK_MAX_CHARS` | `1500` | Used by `corpus:build` |
 | `MAX_MESSAGES` | `10` | Per request |
-| `MAX_MESSAGE_CHARS` | `2000` | Per message |
+| `MAX_MESSAGE_CHARS` | `2000` | Per assistant message in history |
+| `MAX_QUESTION_CHARS` | `500` | Per user message (the question, SPEC AC-1.5) |
 | `REQUEST_TIMEOUT_MS` | `60000` | Whole chat request |
 | `FIRST_TOKEN_TIMEOUT_MS` | `15000` | Abort if Claude sends no text in time |
 | `ANTHROPIC_MAX_RETRIES` | `2` | SDK retries before the first byte only |

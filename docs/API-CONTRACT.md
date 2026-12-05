@@ -18,7 +18,7 @@ Every non-2xx JSON response, and the SSE `error` event payload, uses this shape:
 {
   "error": {
     "code": "invalid_request",
-    "message": "messages[2].content must be at most 2000 characters.",
+    "message": "messages[2].content must be at most 500 characters.",
     "requestId": "7b0f6f0e-6d2f-4c77-9d0b-3a1d2f6e8c11",
     "retryable": false,
     "details": [{ "path": "messages.2.content", "issue": "too_big" }]
@@ -107,7 +107,7 @@ Headers: `Content-Type: application/json`, `Accept: text/event-stream`. (Browser
 
 Rules (violations return 400 `invalid_request`):
 - `messages`: array, 1 to 10 items, strictly alternating is NOT required, but the last item MUST have `role: "user"`.
-- `role`: `"user"` or `"assistant"`. `content`: string, 1 to 2000 characters after trimming, no NUL characters.
+- `role`: `"user"` or `"assistant"`. `content`: string, no NUL characters, 1 to 500 characters after trimming when `role` is `"user"` (`MAX_QUESTION_CHARS`, SPEC AC-1.5) and 1 to 2000 when `role` is `"assistant"` (`MAX_MESSAGE_CHARS`).
 - No other fields are allowed (unknown keys are rejected).
 - The server is stateless: the client sends the history it wants considered. The assistant `content` sent back is the plain answer text as received (citation markers like `[1]` included); the server ignores markers in history.
 
