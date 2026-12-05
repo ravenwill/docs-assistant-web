@@ -1,0 +1,15 @@
+event: meta
+data: {"requestId":"3a9c5d72-8b21-4d40-8c3f-7a2b1d6e0f55","model":"claude-sonnet-5-5","retrieval":{"query":"Explain guards in detail","topK":6,"retrievalMs":2,"topScore":12.4,"minScore":4.0,"sources":[{"index":1,"sourceId":"guards","chunkId":"guards#1","title":"Guards","heading":"Guards > Authorization guard","url":"https://docs.nestjs.com/guards#authorization-guard","score":12.4}]}}
+
+event: delta
+data: {"text":"Guards decide whether a request is handled by the route handler [1]. They run after middleware and before "}
+
+event: citation
+data: {"index":1,"sourceId":"guards","chunkId":"guards#1","title":"Guards","heading":"Guards > Authorization guard","url":"https://docs.nestjs.com/guards#authorization-guard","snippet":"A guard is a class annotated with the @Injectable() decorator, which implements the CanActivate interface."}
+
+event: usage
+data: {"model":"claude-sonnet-5-5","inputTokens":2100,"outputTokens":1024,"cacheReadTokens":0,"cacheCreationTokens":0,"costUsd":0.0217,"costEstimated":true,"pricingVersion":"2026-12-04","latencyMs":9000,"timeToFirstTokenMs":700}
+
+event: done
+data: {"requestId":"3a9c5d72-8b21-4d40-8c3f-7a2b1d6e0f55","finishReason":"truncated","refusalReason":null,"citedSourceIds":["guards"]}
+

@@ -1,0 +1,18 @@
+event: meta
+data: {"requestId":"4b0d6e83-9c32-4e51-9d40-8b3c2e7f1a66","model":"claude-sonnet-5-5","retrieval":{"query":"What are pipes?","topK":6,"retrievalMs":2,"topScore":9.9,"minScore":4.0,"sources":[{"index":1,"sourceId":"pipes","chunkId":"pipes#0","title":"Pipes","heading":"Pipes","url":"https://docs.nestjs.com/pipes","score":9.9}]}}
+
+event: delta
+data: {"text":"Pipes transform or validate input [1]. "}
+
+event: delta
+data: {"text":"They can also be applied globally [4]."}
+
+event: citation
+data: {"index":1,"sourceId":"pipes","chunkId":"pipes#0","title":"Pipes","heading":"Pipes","url":"https://docs.nestjs.com/pipes","snippet":"A pipe is a class annotated with the @Injectable() decorator, which implements the PipeTransform interface."}
+
+event: usage
+data: {"model":"claude-sonnet-5-5","inputTokens":1800,"outputTokens":40,"cacheReadTokens":0,"cacheCreationTokens":0,"costUsd":null,"costEstimated":true,"pricingVersion":null,"latencyMs":1800,"timeToFirstTokenMs":500}
+
+event: done
+data: {"requestId":"4b0d6e83-9c32-4e51-9d40-8b3c2e7f1a66","finishReason":"answered","refusalReason":null,"citedSourceIds":["pipes"]}
+

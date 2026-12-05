@@ -1,0 +1,12 @@
+event: meta
+data: {"requestId":"2e8d4b61-7a10-4c3f-9b2e-6f1a0c5d9e44","model":"claude-sonnet-5-5","retrieval":{"query":"How do I deploy NestJS to Mars?","topK":6,"retrievalMs":3,"topScore":5.2,"minScore":4.0,"sources":[{"index":1,"sourceId":"faq/serverless","chunkId":"faq/serverless#1","title":"Serverless","heading":"Serverless > Getting started","url":"https://docs.nestjs.com/faq/serverless","score":5.2}]}}
+
+event: delta
+data: {"text":"I can't answer that from the NestJS documentation I have. Try asking about NestJS modules, providers, controllers, pipes, guards, or testing."}
+
+event: usage
+data: {"model":"claude-sonnet-5-5","inputTokens":1900,"outputTokens":12,"cacheReadTokens":0,"cacheCreationTokens":0,"costUsd":0.0059,"costEstimated":true,"pricingVersion":"2026-12-04","latencyMs":1500,"timeToFirstTokenMs":900}
+
+event: done
+data: {"requestId":"2e8d4b61-7a10-4c3f-9b2e-6f1a0c5d9e44","finishReason":"refused","refusalReason":"model_declined","citedSourceIds":[]}
+
