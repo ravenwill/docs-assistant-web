@@ -1,0 +1,21 @@
+event: meta
+data: {"requestId":"7b0f6f0e-6d2f-4c77-9d0b-3a1d2f6e8c11","model":"claude-sonnet-5-5","retrieval":{"query":"How do I register a custom provider with useFactory?","topK":6,"retrievalMs":3,"topScore":14.82,"minScore":4.0,"sources":[{"index":1,"sourceId":"fundamentals/custom-providers","chunkId":"fundamentals/custom-providers#4","title":"Custom providers","heading":"Custom providers > Factory providers: useFactory","url":"https://docs.nestjs.com/fundamentals/custom-providers#factory-providers-usefactory","score":14.82},{"index":2,"sourceId":"fundamentals/injection-scopes","chunkId":"fundamentals/injection-scopes#2","title":"Injection scopes","heading":"Injection scopes > Provider hierarchy","url":"https://docs.nestjs.com/fundamentals/injection-scopes","score":6.1}]}}
+
+event: delta
+data: {"text":"Register it with `provide` and `useFactory`, "}
+
+event: delta
+data: {"text":"and list dependencies in `inject` [1]. "}
+
+event: delta
+data: {"text":"The factory can also be `async` [1]."}
+
+event: citation
+data: {"index":1,"sourceId":"fundamentals/custom-providers","chunkId":"fundamentals/custom-providers#4","title":"Custom providers","heading":"Custom providers > Factory providers: useFactory","url":"https://docs.nestjs.com/fundamentals/custom-providers#factory-providers-usefactory","snippet":"The useFactory syntax allows for creating providers dynamically. The actual provider will be supplied by the value returned from a factory function."}
+
+event: usage
+data: {"model":"claude-sonnet-5-5","inputTokens":2310,"outputTokens":64,"cacheReadTokens":0,"cacheCreationTokens":0,"costUsd":0.0079,"costEstimated":true,"pricingVersion":"2026-12-04","latencyMs":2410,"timeToFirstTokenMs":640}
+
+event: done
+data: {"requestId":"7b0f6f0e-6d2f-4c77-9d0b-3a1d2f6e8c11","finishReason":"answered","refusalReason":null,"citedSourceIds":["fundamentals/custom-providers"]}
+

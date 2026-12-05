@@ -1,0 +1,6 @@
+event: meta
+data: {"requestId":"5d2b7c11-9e3a-4a58-b1d4-77f0c0a1e222","model":"claude-sonnet-5-5","retrieval":{"query":"How do guards work?","topK":6,"retrievalMs":2,"topScore":11.3,"minScore":4.0,"sources":[]}}
+
+event: error
+data: {"error":{"code":"upstream_timeout","message":"The model took too long to respond. Please try again.","requestId":"5d2b7c11-9e3a-4a58-b1d4-77f0c0a1e222","retryable":true}}
+

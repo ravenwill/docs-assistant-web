@@ -1,0 +1,12 @@
+event: meta
+data: {"requestId":"1c9a3e52-4f0b-4d35-8f55-0d6e2a9b7a10","model":"none","retrieval":{"query":"What is the capital of France?","topK":6,"retrievalMs":2,"topScore":0.4,"minScore":4.0,"sources":[]}}
+
+event: delta
+data: {"text":"I can't answer that from the NestJS documentation I have. Try asking about NestJS modules, providers, controllers, pipes, guards, or testing."}
+
+event: usage
+data: {"model":"none","inputTokens":0,"outputTokens":0,"cacheReadTokens":0,"cacheCreationTokens":0,"costUsd":0,"costEstimated":true,"pricingVersion":"2026-12-04","latencyMs":3,"timeToFirstTokenMs":null}
+
+event: done
+data: {"requestId":"1c9a3e52-4f0b-4d35-8f55-0d6e2a9b7a10","finishReason":"refused","refusalReason":"no_sources","citedSourceIds":[]}
+
